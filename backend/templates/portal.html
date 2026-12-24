@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>{% if login %}Admin sign in{% else %}Dashboard{% endif %} · FoodExpress</title>
+<link rel="icon" href="/static/assets/mark.svg">
+<link rel="stylesheet" href="/static/css/portal.css">
+<script defer src="/static/js/ui.js"></script>
+<script defer src="/static/js/portal.js"></script>
+</head>
+<body>
+{% macro brand() %}
+<a class="brand" href="/" aria-label="FoodExpress storefront"><img src="/static/assets/mark.svg" width="39" height="34" alt=""><span>Food<b>Express</b></span></a>
+{% endmacro %}
+{% if login %}
+<main class="login">
+<section class="cover">{{ brand() }}
+<div><p class="kicker">FoodExpress · Operations</p><h1>From the kitchen<br>to the doorstep<span>.</span></h1></div></section>
+<section class="entry">
+<div class="between">{{ brand() }}<button data-do="theme" aria-label="Toggle theme" class="square"></button></div>
+<div class="access">
+<div class="emblem" data-icon="dish"></div>
+<p class="kicker">Administrator access</p>
+<h2>Welcome back</h2>
+<p>Sign in to manage your FoodExpress store.</p>
+<form id="sign-in">
+<label>Email address<input name="email" type="email" maxlength="254" placeholder="you@company.com" autocomplete="username" required></label>
+<label>Password<input name="password" type="password" maxlength="128" placeholder="Enter your password" autocomplete="current-password" required></label>
+<label class="check"><input type="checkbox" id="show"> Show password</label>
+<div role="alert">{% if denied %}Administrator access required. Sign in with an administrator account.{% endif %}</div>
+<button class="primary wide" type="submit">Sign in <i data-icon="arrow"></i></button>
+</form></div>
+<a class="quiet" href="/"><i data-icon="left"></i> Back to storefront</a>
+</section></main>
+{% else %}
+<aside id="sidebar">
+<div class="between">{{ brand() }}<button data-do="collapse" aria-label="Toggle sidebar" class="square" data-icon="menu"></button></div>
+<p class="kicker">Workspace</p>
+<nav aria-label="Administration"></nav>
+<div class="bottom">
+<a class="nav" href="/" title="Storefront"><i data-icon="external"></i><span>View storefront</span></a>
+<button class="nav" title="Log out" data-do="logout"><i data-icon="exit"></i><span>Log out</span></button>
+<a class="identity" href="#profile" title="Admin profile"><b class="avatar">{{ name[0]|upper }}</b><span>{{ name }}<small>Administrator</small></span></a>
+</div></aside>
+<button id="scrim" aria-label="Close sidebar" data-do="collapse"></button>
+<main class="workspace">
+<header class="between"><div class="row"><button class="square" id="mobile" data-icon="menu" data-do="collapse" aria-label="Open navigation"></button><span class="muted breadcrumb">FoodExpress &nbsp; /</span> <strong id="crumb"></strong></div>
+<div class="row"><button class="square" data-do="reload" data-icon="refresh" title="Refresh data" aria-label="Refresh data"></button><button class="square" data-do="theme" aria-label="Toggle theme"></button><a href="#profile" aria-label="Admin profile" class="avatar">{{ name[0]|upper }}</a></div></header>
+<div class="page"><div id="intro" class="between"></div><div id="view" aria-live="polite"></div></div>
+</main>
+<dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+<dialog id="confirm" aria-labelledby="confirm-title"><form method="dialog"><h2 id="confirm-title"></h2><p></p><div class="row"><button value="no" class="secondary" autofocus>Go back</button><button value="yes" class="primary">Confirm</button></div></form></dialog>
+{% endif %}
+<div id="toast" role="status" hidden></div>
+</body></html>

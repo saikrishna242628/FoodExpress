@@ -1,0 +1,60 @@
+Hyderabadi dum chicken with saffron basmati and fried onions
+Tender mutton layered with fragrant spiced rice
+Paneer cubes cooked with mint and long-grain rice
+Crisp rice crepe filled with turmeric potato masala
+Steamed rice cakes served with lentil and vegetable stew
+Puffed wheat breads with a ginger potato curry
+Tandoori chicken in a buttery tomato gravy
+Paneer in creamy tomato and cashew sauce
+Wok-fried rice with chicken and spring onions
+Stir-fried noodles with cabbage and peppers
+Fiery fried chicken tossed with curry leaves
+Crisp cauliflower florets in a tangy garlic sauce
+Thin crust with tomato, mozzarella and basil
+Seasoned chicken patty with lettuce on a toasted bun
+Soft milk dumplings soaked in cardamom syrup
+Chilled chenna patties in saffron milk
+Ripe mango blended with chilled yoghurt
+Fresh lime and soda over ice
+Rice with pappu, vegetable curry, pickle and curd
+Steamed rice with chicken curry, rasam and curd
+Pesarattu|Breakfast|85|Green gram crepe with ginger chutney
+Medu Vada|Breakfast|65|Crisp urad dal rings with coconut chutney
+Upma|Breakfast|65|Roasted semolina with mustard seeds and vegetables
+Gongura Chicken|Andhra|255|Chicken simmered with tart sorrel leaves
+Gutti Vankaya|Andhra|165|Baby aubergines stuffed with peanut and sesame paste
+Pulihora|Andhra|98|Tamarind rice with roasted peanuts and curry leaves
+Sarva Pindi|Telangana|85|Crispy rice flour pancake with peanuts and chana dal
+Sakinalu|Telangana|75|Crunchy rice and sesame spirals
+Chole Bhature|North Indian|155|Spiced chickpeas with puffed fried breads
+Dal Makhani|North Indian|189|Slow-cooked black lentils with butter
+Rajma Chawal|North Indian|159|Kidney bean curry with basmati rice
+Vegetable Biryani|Biryani|169|Seasonal vegetables layered with aromatic rice
+Mushroom Biryani|Biryani|189|Pepper mushrooms with basmati and mint
+Andhra Chicken Curry|Curries|239|Bone-in chicken in a red chilli onion gravy
+Mutton Rogan Josh|Curries|329|Slow braised mutton with fennel and Kashmiri chilli
+Palak Paneer|Paneer|199|Soft cottage cheese in a spinach puree
+Kadai Paneer|Paneer|215|Paneer and bell peppers with crushed coriander
+Garlic Naan|Breads|55|Soft leavened flatbread topped with minced garlic
+Tandoori Roti|Breads|35|Whole wheat bread baked in a clay oven
+Paneer Tikka|Tandoori|219|Charred yoghurt-marinated paneer and peppers
+Tandoori Chicken|Tandoori|289|Clay oven chicken with lemon and spices
+Chilli Chicken|Chinese|209|Crisp chicken with soy, onion and green chillies
+Veg Fried Rice|Fried rice|139|Wok-tossed rice with beans and carrots
+Chicken Hakka Noodles|Noodles|179|Chicken strips and vegetables with springy noodles
+Corn Pizza|Pizza|219|Sweetcorn and mozzarella over tomato sauce
+Aloo Tikki Burger|Burgers|119|Spiced potato patty with mint chutney
+Grilled Cheese Sandwich|Sandwiches|109|Buttered toast with a melted cheese filling
+Pani Puri|Street food|69|Crisp shells with potato and mint water
+Pav Bhaji|Street food|119|Mashed vegetable curry with buttered rolls
+Samosa|Snacks|49|Flaky pastry with potato and peas
+Mirchi Bajji|Snacks|65|Green chillies fried in chickpea batter
+Jalebi|Sweets|75|Crisp spirals dipped in sugar syrup
+Kaju Katli|Sweets|139|Diamond-cut cashew fudge
+Vanilla Ice Cream|Ice cream|79|Two scoops of creamy vanilla
+Kulfi|Ice cream|99|Frozen reduced milk with pistachio
+Watermelon Juice|Juices|89|Fresh pressed watermelon served chilled
+Orange Juice|Juices|99|Fresh squeezed orange with pulp
+Chocolate Milkshake|Milkshakes|129|Cocoa blended with cold milk and ice cream
+Masala Chai|Tea and coffee|39|Milk tea brewed with ginger and cardamom
+Filter Coffee|Tea and coffee|49|South Indian coffee decoction with frothy milk

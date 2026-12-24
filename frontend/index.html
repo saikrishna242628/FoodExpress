@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="FoodExpress — discover delicious food and order your favourites."
+    />
+    <meta name="theme-color" content="#fff9f2" />
+    <title>FoodExpress | Good food, delivered with joy</title>
+    <link
+      rel="preload"
+      href="/static/assets/fonts/fraunces.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/static/assets/fonts/dm-sans.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+
+<link rel="icon" href="/static/assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/style.css">
+<link rel="stylesheet" href="/static/css/components.css">
+<link rel="stylesheet" href="/static/css/shop.css">
+<link rel="stylesheet" href="/static/css/responsive.css">
+<link rel="stylesheet" href="/static/css/animations.css">
+<script defer src="/static/js/translations.js"></script>
+<script defer src="/static/js/navigation.js"></script>
+<script defer src="/static/js/main.js"></script>
+<script defer src="/static/js/dictionary.js"></script>
+<script defer src="/static/js/language.js"></script>
+<script defer src="/static/js/api.js"></script>
+<script defer src="/static/js/effects.js"></script>
+<script defer src="/static/js/ui.js"></script>
+<script defer src="/static/js/discovery.js"></script>
+<script defer src="/static/js/customer.js"></script>
+<script defer src="/static/js/admin.js"></script>
+<script defer src="/static/js/shop.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="#home" aria-label="FoodExpress home"><img alt="" width="46" height="38" src="/static/assets/mark.svg">Food<span>Express</span></a>
+<a id="location" class="location" href="#profile"></a>
+<a id="menu-link" href="#menu">Menu</a><form role="search" id="search" autocomplete="off"><span id="lens"></span><input type="search" name="q" placeholder="Search for dishes" aria-label="Search" role="combobox" aria-autocomplete="list" aria-controls="suggest" aria-expanded="false"><button type="submit" aria-label="Search"><kbd>/</kbd></button><div id="suggest" role="listbox" hidden></div></form>
+<label class="language"><span></span><select id="language-selector" aria-label="Language"><option value="en">English</option><option value="te">తెలుగు</option><option value="hi">हिन्दी</option><option value="ta">தமிழ்</option></select></label>
+<button class="icon-button" type="button" id="theme"></button>
+<a class="icon-button saves" href="#favorites"></a>
+<div id="identity"></div>
+<a href="#cart" class="primary cart-link" aria-label="Cart"><span></span><b id="count" class="cart-count" aria-live="polite">0</b></a>
+<button type="button" class="icon-button menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation"></button>
+<nav class="primary-nav" id="primary-navigation"></nav>
+</div></header>
+<main id="main-content" tabindex="-1"><div class="container skeleton"></div></main>
+<footer class="site-footer"><div class="container"><div id="foot-brand"></div><div id="foot-links"></div><div class="legal"><span>© <span id="current-year"></span> FoodExpress</span><span id="sample-label">Sample ratings</span><a id="credits" href="/static/credits.html">Photo credits</a></div></div></footer>
+<div class="bottom-nav" role="navigation"></div><div id="mobile-cart"></div>
+<button type="button" id="top" class="icon-button" hidden></button>
+<dialog id="overlay" aria-labelledby="overlay-title"></dialog>
+<dialog id="confirm-box" aria-labelledby="confirm-title"></dialog>
+<div id="toast-region" role="status" class="toast-region"></div>
+</body></html>

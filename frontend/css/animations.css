@@ -1,0 +1,76 @@
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(9px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes slide {
+  from {
+    transform: translateX(100%);
+  }
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes shimmer {
+  from {
+    background-position: 100%;
+  }
+  to {
+    background-position: -50%;
+  }
+}
+@keyframes tick {
+  from {
+    opacity: 0;
+    transform: scale(0.4) rotate(-20deg);
+  }
+  70% {
+    transform: scale(1.18);
+  }
+}
+@keyframes feast {
+  from {
+    transform: scale(1.028);
+  }
+}
+.feast {
+  animation: feast 0.9s var(--ease);
+}
+.arrive,
+.page,
+.item-control > * {
+  animation: arrive 0.28s var(--ease);
+}
+.feedback-particle {
+  position: fixed;
+  pointer-events: none;
+  z-index: 150;
+}
+.heart-spark {
+  height: 7px;
+  width: 7px;
+  border-radius: 50%;
+}
+.cart-flight {
+  padding: 4px 9px;
+  color: white;
+  background: #e84919;
+  font-weight: bold;
+  border-radius: 15px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "FoodExpressDirectSmsHyderabad",
+      "Effect": "Allow",
+      "Action": [
+        "sns:GetSMSSandboxAccountStatus",
+        "sns:CheckIfPhoneNumberIsOptedOut",
+        "sns:Publish"
+      ],
+      "Resource": "*",
+      "Condition": {
+        "StringEquals": {
+          "aws:RequestedRegion": "ap-south-2"
+        }
+      }
+    }
+  ]
+}
